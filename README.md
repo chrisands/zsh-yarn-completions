@@ -1,3 +1,5 @@
+
+
 # zsh yarn completions
 > Yarn completions for Z-shell that supports `yarn workspaces`
 
@@ -36,7 +38,7 @@ plugins+=(zsh-yarn-completions)
 ```
 
 ### Manually
-Clone this repository somewhere (~/.zsh-yarn-completion for example)
+Clone this repository somewhere (~/.zsh-yarn-completions for example)
 ```
 git clone https://github.com/chrisands/zsh-yarn-completions.git ~/.zsh-yarn-completions
 ```
